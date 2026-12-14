@@ -1,0 +1,29 @@
+# Legadoss
+
+Tecnología que deja algo bueno. Sitio web de Legadoss: apps gratuitas que cuidan la atención en vez de capturarla.
+
+## Contenido
+
+| Ruta | Qué es |
+| --- | --- |
+| `index.html` | Página principal |
+| `manifiesto.html` | Manifiesto Legadoss |
+| `recursos.html` | Página de recursos de marca con descargas |
+| `css/estilos.css` | Estilos compartidos |
+| `marca/` | Logos, ícono de app y favicon en SVG, PNG, PDF, WebP, JPG e ICO |
+| `marca/legadoss-logo.zip` | Todos los recursos de marca en un solo archivo |
+
+## Ver el sitio
+
+Es un sitio estático sin dependencias. Abre `index.html` en el navegador, o publícalo con GitHub Pages:
+**Settings → Pages → Deploy from a branch → `main` / root**.
+
+## Marca
+
+- Verde quillay `#1E4D3B` · Claro `#F4F6F2` · Tinta `#1B2A23`
+- Tipografía: [Outfit](https://fonts.google.com/specimen/Outfit), grosor 600 para el nombre.
+- El símbolo es una hoja de quillay, árbol nativo de Chile.
+
+Los SVG del logo con nombre usan la tipografía Outfit cargada desde Google Fonts.
+
+Contacto: hola@legadoss.com
