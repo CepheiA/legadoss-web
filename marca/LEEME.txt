@@ -5,7 +5,7 @@ Colores
   Claro           #F4F6F2
   Tinta           #1B2A23
 
-Tipografía del nombre: Outfit, grosor 600 (Google Fonts, licencia libre OFL).
+Tipografía del nombre: Outfit, grosor 600 (licencia libre OFL, incluida en tipografia/).
 
 Carpetas
   simbolo-hoja/     La hoja sola: verde, clara (para fondos oscuros) y una tinta.
@@ -13,8 +13,7 @@ Carpetas
   icono-app/        Ícono redondeado, cuadrado (para tiendas de apps, que redondean solas)
                     y circular (para redes). SVG, PNG (48 a 1024 px), PDF, WebP y JPG.
   favicon/          favicon.ico, favicon.svg, PNG de 16, 32 y 48 px y apple-touch-icon.
-  logo-con-nombre/  Logo horizontal, negativo, una tinta y vertical, en SVG.
-                    El nombre usa la tipografía Outfit: se ve bien en navegadores con
-                    internet o con Outfit instalada. Para PNG o PDF del logo con nombre,
-                    exporta desde el diseño (Compartir > Exportar) o instala Outfit antes
-                    de convertir.
+  logo-con-nombre/  Horizontal, horizontal con fondo verde, una tinta, blanco y vertical.
+                    SVG con el texto en trazos, PNG (600, 1200 y 2400 px, fondo
+                    transparente), PDF, WebP y JPG.
+  tipografia/       Outfit Regular, Medium y SemiBold con su licencia.

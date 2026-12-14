@@ -10,7 +10,7 @@ Tecnología que deja algo bueno. Sitio web de Legadoss: apps gratuitas que cuida
 | `manifiesto.html` | Manifiesto Legadoss |
 | `recursos.html` | Página de recursos de marca con descargas |
 | `css/estilos.css` | Estilos compartidos |
-| `marca/` | Logos, ícono de app y favicon en SVG, PNG, PDF, WebP, JPG e ICO |
+| `marca/` | Logos, ícono de app, favicon y tipografía, en SVG, PNG, PDF, WebP, JPG e ICO |
 | `marca/legadoss-logo.zip` | Todos los recursos de marca en un solo archivo |
 
 ## Ver el sitio
@@ -24,6 +24,6 @@ Es un sitio estático sin dependencias. Abre `index.html` en el navegador, o pub
 - Tipografía: [Outfit](https://fonts.google.com/specimen/Outfit), grosor 600 para el nombre.
 - El símbolo es una hoja de quillay, árbol nativo de Chile.
 
-Los SVG del logo con nombre usan la tipografía Outfit cargada desde Google Fonts.
+Los logos con nombre tienen el texto convertido a trazos, así que se ven igual en cualquier programa sin instalar la tipografía. La carpeta `marca/tipografia/` incluye Outfit con su licencia OFL.
 
 Contacto: hola@legadoss.com
