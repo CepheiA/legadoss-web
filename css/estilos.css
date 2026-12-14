@@ -222,3 +222,19 @@ a { color: inherit; }
   .portada::before { width: 320px; height: 320px; }
 }
 @media (prefers-reduced-motion: reduce) { .app:hover, .compromisos.tarjetas li:hover { transform: none; } }
+
+/* Páginas legales */
+.legal { padding: 96px 0 120px; }
+.legal .contenedor { max-width: 760px; }
+.legal h1 { font-size: clamp(40px, 6vw, 72px); line-height: 1; letter-spacing: -0.045em; font-weight: 400; margin: 0 0 16px; }
+.legal h1 strong { font-weight: 600; color: var(--verde); }
+.legal .fecha { color: var(--suave); font-size: 15px; margin: 0 0 48px; }
+.legal .resumen { background: #E3EDE6; border-radius: 24px; padding: 28px 32px; margin: 0 0 56px; }
+.legal .resumen h2 { margin-top: 0; }
+.legal .resumen ul { margin-bottom: 0; }
+.legal h2 { font-size: 24px; font-weight: 600; letter-spacing: -0.02em; color: var(--verde); margin: 48px 0 12px; }
+.legal p, .legal li { color: #2F3B35; }
+.legal ul { padding-left: 1.2em; }
+.legal li { margin-bottom: 8px; }
+.legal a { color: var(--verde); }
+.pie nav { display: flex; gap: 20px; flex-wrap: wrap; }
