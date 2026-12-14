@@ -10,6 +10,8 @@ Diseño minimalista: tipografía Outfit, mucho espacio en blanco y una hoja de q
 | --- | --- |
 | `index.html` | Página principal |
 | `manifiesto.html` | Manifiesto Legadoss |
+| `privacidad-farmeatucasa.html` | Política de privacidad de FarmeaTuCasa |
+| `borrar-cuenta-farmeatucasa.html` | Cómo borrar la cuenta y los datos de FarmeaTuCasa (enlace para Google Play) |
 | `css/estilos.css` | Estilos compartidos |
 | `js/animaciones.js` | Aparición suave de los bloques al bajar |
 | `marca/` | Logos, ícono de app, favicon y tipografía, en SVG, PNG, PDF, WebP, JPG e ICO |

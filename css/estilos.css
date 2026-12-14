@@ -238,3 +238,13 @@ a { color: inherit; }
 .legal li { margin-bottom: 8px; }
 .legal a { color: var(--verde); }
 .pie nav { display: flex; gap: 20px; flex-wrap: wrap; }
+
+/* Celulares angostos (360 px): el menú cabe junto al logo */
+@media (max-width: 420px) {
+  .encabezado .contenedor { gap: 12px; }
+  .logo { gap: 6px; }
+  .logo .hoja { width: 26px; height: 26px; }
+  .logo span { font-size: 19px; }
+  .menu { gap: 14px; }
+  .menu a { font-size: 14px; }
+}
