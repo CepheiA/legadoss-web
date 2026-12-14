@@ -2,13 +2,14 @@
 
 Tecnología que deja algo bueno. Sitio web de Legadoss: apps gratuitas que cuidan la atención en vez de capturarla.
 
+El diseño del sitio se inspira en los recortes de papel (*papiers découpés*) de Henri Matisse: formas orgánicas recortadas en colores planos.
+
 ## Contenido
 
 | Ruta | Qué es |
 | --- | --- |
 | `index.html` | Página principal |
 | `manifiesto.html` | Manifiesto Legadoss |
-| `recursos.html` | Página de recursos de marca con descargas |
 | `css/estilos.css` | Estilos compartidos |
 | `marca/` | Logos, ícono de app, favicon y tipografía, en SVG, PNG, PDF, WebP, JPG e ICO |
 | `marca/legadoss-logo.zip` | Todos los recursos de marca en un solo archivo |
