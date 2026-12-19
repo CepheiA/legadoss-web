@@ -1,0 +1,10 @@
+# Solo se publican los archivos que usa el sitio; el kit de marca queda en el repo.
+.git
+.assetsignore
+README.md
+wrangler.jsonc
+worker
+marca/*
+!marca/favicon
+!marca/tipografia
+!marca/compartir

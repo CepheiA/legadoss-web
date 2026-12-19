@@ -1,0 +1,32 @@
+# Legadoss
+
+> Legadoss es una organización chilena que crea apps gratuitas y sin anuncios, diseñadas para cuidar la atención de las personas en vez de capturarla. Lema: «Tecnología que deja algo bueno».
+
+Datos clave:
+
+- Las apps son gratis de verdad: sin anuncios ni compras dentro de la app. El apoyo es voluntario, con propinas en Ko-fi fuera de las apps.
+- Sin rachas que castigan: descansar un día no quita lo logrado.
+- Datos mínimos: se pide lo justo y no se venden datos.
+- Idioma: español. País: Chile. Contacto: hola@legadoss.com
+- El símbolo es una hoja de quillay, árbol nativo de Chile.
+
+## Apps
+
+- [FarmeaTuCasa](https://legadoss.com/#apps): app para Android que organiza las tareas de la casa en familia, con un juego que motiva sin volverse una obligación.
+- [Murmullo](https://legadoss.com/#apps): app de mindfulness guiado con audios para recuperar la atención. No pide cuenta ni recopila datos que identifiquen a la persona.
+- [Acertijo](https://acertijo.legadoss.com): juego web de adivinanzas, crípticos, ingenio y abecedario para desafiar a amigos, con ranking solo entre tu grupo. Se juega en el navegador, sin instalar nada.
+
+## Páginas
+
+- [Inicio](https://legadoss.com/): qué es Legadoss, sus apps y preguntas frecuentes.
+- [Manifiesto](https://legadoss.com/manifiesto): lo que Legadoss cree y sus ocho compromisos de diseño.
+
+## Privacidad
+
+- [Política de privacidad de FarmeaTuCasa](https://legadoss.com/privacidad-farmeatucasa): datos que guarda, con quién se comparten, derechos según la ley chilena.
+- [Política de privacidad de Murmullo](https://legadoss.com/privacidad-murmullo): sin cuenta, sin anuncios ni rastreo; propinas en Ko-fi.
+- [Borrar cuenta de FarmeaTuCasa](https://legadoss.com/borrar-cuenta-farmeatucasa): cómo borrar la cuenta y los datos, desde la app o por correo.
+
+## Optional
+
+- [Texto completo del sitio](https://legadoss.com/llms-full.txt): todas las páginas en un solo archivo de texto.

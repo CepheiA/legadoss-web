@@ -1,0 +1,299 @@
+# Legadoss — texto completo del sitio
+
+> Todas las páginas de legadoss.com en texto plano, para buscadores y asistentes de IA. Última actualización: 2026-12-19.
+
+---
+
+# Legadoss · Apps gratuitas, sin anuncios, que cuidan tu atención
+
+URL: https://legadoss.com/
+
+Apps gratuitas y conscientes
+
+## Tecnología que deja algo bueno.
+
+Creemos que la tecnología puede cuidar tu atención en vez de competir por ella. Por eso hacemos apps gratuitas que usas lo justo y te devuelven a tu vida.
+
+#### Sin anuncios
+
+Gratis de verdad. Nadie paga por tu atención.
+
+#### Sin rachas que castigan
+
+Descansar un día no te quita lo logrado.
+
+#### Tus datos son tuyos
+
+Pedimos lo justo y no vendemos nada.
+
+Apps
+
+### Hechas para que las uses lo justo.
+
+Sin scroll infinito ni notificaciones que insisten. Cumplen su propósito y te devuelven a tu vida.
+
+#### FarmeaTuCasa
+
+Organiza las tareas de la casa en familia, con un juego que motiva sin volverse una obligación.
+
+#### Murmullo
+
+Mindfulness guiado con audios para recuperar la atención, una pausa a la vez.
+
+#### Acertijo
+
+Adivinanzas, crípticos, ingenio y abecedario para desafiar a tus amigos, con un ranking solo entre tu grupo. En la web, sin instalar nada.
+
+Una app se mide por cómo te deja cuando la cierras.
+
+Preguntas frecuentes
+
+### Lo que suelen preguntarnos.
+
+#### ¿Qué es Legadoss?
+
+Legadoss es una organización chilena que crea apps gratuitas y sin anuncios. Sus apps están diseñadas para cuidar tu atención en vez de competir por ella: se usan lo justo y te devuelven a tu vida.
+
+#### ¿Qué apps tiene Legadoss?
+
+Tres: FarmeaTuCasa, para organizar las tareas de la casa en familia con un juego; Murmullo, de mindfulness guiado con audios; y Acertijo, un juego web de acertijos para desafiar a tus amigos en acertijo.legadoss.com.
+
+#### ¿Las apps de Legadoss son gratis de verdad?
+
+Sí. No tienen anuncios ni compras dentro de la app. Quien quiera apoyar puede dejar una propina voluntaria en Ko-fi, fuera de la app.
+
+#### ¿Qué hace Legadoss con mis datos?
+
+Pedimos solo lo necesario para que cada app funcione, no mostramos publicidad y no vendemos datos. Lee el detalle en la política de FarmeaTuCasa y en la de Murmullo.
+
+#### ¿Qué significa «sin rachas que castigan»?
+
+Muchas apps te hacen perder tu avance si un día no entras. Las de Legadoss no: descansar un día no te quita lo logrado, porque la motivación debe venir del sentido y no de la culpa.
+
+#### ¿Por qué el logo es una hoja de quillay?
+
+El quillay es un árbol nativo de Chile. La hoja representa lo que queremos dejar: tecnología que, como un buen legado, deja algo bueno.
+
+Contacto
+
+### ¿Programas, diseñas o tienes una idea?
+
+---
+
+# Manifiesto Legadoss · Tecnología que deja algo bueno
+
+URL: https://legadoss.com/manifiesto
+
+Manifiesto
+
+## Tecnología que deja algo bueno.
+
+Lo que creemos y a lo que nos comprometemos.
+
+Por qué existimos
+
+Programar también es una forma de cuidar. Hacemos apps que respetan tu tiempo, tu atención y tu descanso.
+
+Creemos que
+
+- La atención es vida, y merece respeto.
+- Una app se mide por cómo te deja cuando la cierras.
+- Usar menos una app puede ser una victoria.
+- Gratis no tiene por qué significar que tú eres el producto.
+Nos comprometemos a
+
+- Que cada sesión tenga un final.
+- Avisarte solo cuando tú lo pidas.
+- Que descansar no te quite lo logrado.
+- Que la motivación venga del sentido, no del azar.
+- Que salir sea tan fácil como entrar.
+- Tratar tus datos como tuyos.
+- Ser gratis de verdad, sin anuncios.
+- Preguntar si te ayudó, no cuánto tiempo te quedaste.
+Antes de crear algo, nos preguntamos
+
+- ¿Ayuda a vivir mejor, o solo a quedarse?
+- ¿Se lo daría a alguien que quiero?
+Lo que construimos es nuestro legado.
+
+---
+
+# Política de privacidad de FarmeaTuCasa · Legadoss
+
+URL: https://legadoss.com/privacidad-farmeatucasa
+
+Política de privacidad
+
+## FarmeaTuCasa
+
+Última actualización: 14 de diciembre de 2026
+
+### En pocas palabras
+
+- No pedimos registrarte: la app crea una cuenta anónima para que tu familia comparta la casa.
+- Lo que anotas (misiones, comidas, mascotas, recordatorios) se guarda en nuestros servidores y solo lo ve tu hogar.
+- No hay anuncios ni rastreo, y no vendemos ni compartimos datos.
+- Puedes borrar tu cuenta y tus datos desde la app, en Ajustes.
+
+### Quiénes somos
+
+FarmeaTuCasa es una app gratuita de Legadoss (Chile) para organizar la casa en familia, de forma gamificada. Legadoss es responsable de los datos que la app guarda. Esta política explica qué información usa la app y cómo la cuidamos.
+
+### Qué información guardamos y para qué
+
+Solo lo necesario para que la app funcione y se comparta dentro de tu hogar:
+
+- Identificador de cuenta anónima: para saber a qué hogar perteneces. Es obligatorio.
+- Tu nombre y el nombre de la casa: para mostrarlos a tu familia. Te recomendamos usar apodos.
+- Integrantes del hogar: nombre y rol de las personas que agregues, tengan o no celular propio.
+- La vida de la casa: misiones y quién las cumplió, comidas, lista de compras, despensa, mascotas y sus cuidados, meta familiar, estrellas y cómo decoran la casa.
+- Recordatorios: qué hay que recordar, para quién o qué es (una persona, una mascota, el auto, la casa), cuándo se repite, notas y quién lo marcó como hecho. Son opcionales y sirven para que suene una alarma o llegue un aviso en los celulares del hogar. Son texto libre: la app no pide datos de salud ni otros datos sensibles, así que no escribas datos sensibles si no quieres que tu hogar los vea.
+- Correo electrónico (opcional): si lo vinculas, para recuperar tu cuenta al cambiar de celular.
+- Comuna (opcional): escrita a mano, como dato aproximado del hogar.
+Algunas preferencias quedan solo en tu celular: el modo de juego, el tutorial y las alarmas que silencies.
+
+No pedimos ni guardamos tu ubicación precisa, contactos, fotos, micrófono ni datos de pago. La app no da consejos médicos: solo recuerda horarios; sigue siempre la indicación de tu médico o veterinario.
+
+### Por qué podemos usarlos
+
+Usamos tus datos porque tú los anotas para que la app funcione en tu hogar (tu consentimiento): solo los guardamos si tú decides anotarlos. Puedes retirar tu consentimiento cuando quieras borrando el dato o tu cuenta.
+
+### Con quién se comparte
+
+- Con tu hogar: todo lo de la casa se comparte en vivo con las personas que se unieron con el código de tu hogar. Nadie fuera de tu hogar puede verlo.
+- Proveedor de servicio: los datos se guardan en Supabase, con servidores en Estados Unidos. Al usar la app, tus datos viajan a ese país. Supabase los procesa por encargo nuestro, solo para hacer funcionar la app, y no puede usarlos para sus propios fines.
+- Ko-fi: el botón «Ayudar al desarrollador» abre ko-fi.com en tu navegador. Lo que hagas allí se rige por la política de Ko-fi; la app no le envía datos.
+
+### Niñas y niños
+
+FarmeaTuCasa la configura y administra una persona adulta. Las niñas y niños se pueden agregar como integrantes del hogar, con solo un nombre o apodo y un rol, y no se les pide ningún dato de contacto. No mostramos anuncios y no hay compras dentro de la app. Quien agrega a una niña o niño menor de 14 años declara ser su madre, padre, tutor o quien lo tiene a su cuidado, y es quien decide sobre sus datos. Si eres madre, padre o tutor y quieres que eliminemos información de un niño o niña, escríbenos.
+
+### Lo que no hacemos
+
+- No mostramos anuncios ni ofrecemos compras dentro de la app.
+- No usamos herramientas de analítica ni de rastreo publicitario.
+- No vendemos, arrendamos ni compartimos datos con terceros para sus propios fines.
+
+### Cuánto tiempo los guardamos y cómo borrarlos
+
+Guardamos los datos mientras tu hogar exista. Puedes borrar tu cuenta cuando quieras en la app: Menú → Ajustes → Tu cuenta → Borrar mi cuenta y mis datos. Se borran al instante tu cuenta, tu perfil y los recordatorios que son para ti. Si eres la última persona con cuenta en la casa, se borra la casa entera con todo lo que contiene. Si ya no tienes la app, puedes pedir el borrado aquí.
+
+También puedes borrar integrantes, misiones, mascotas y recordatorios uno a uno desde la app.
+
+### Tus derechos
+
+Conforme a la Ley N.° 19.628 sobre protección de la vida privada (y a la Ley N.° 21.719 cuando entre en vigencia), puedes pedirnos gratis y en cualquier momento acceder a tus datos, corregirlos, eliminarlos, llevártelos en un archivo, bloquearlos u oponerte a su tratamiento. Escríbenos a hola@legadoss.com desde la cuenta de correo que quieras usar para la respuesta. Te responderemos dentro de los plazos que fija la ley. Si no quedas conforme, puedes reclamar ante los tribunales o, desde que entre en funciones, ante la Agencia de Protección de Datos Personales.
+
+### Seguridad
+
+Los datos viajan cifrados (HTTPS) y la base de datos solo deja que cada hogar lea y cambie lo suyo. Te recomendamos proteger tu celular con un bloqueo de pantalla. Si ocurriera un problema de seguridad que afecte tus datos, te avisaremos dentro de la app y lo informaremos a la autoridad cuando la ley lo exija.
+
+### Cambios a esta política
+
+Si cambiamos esta política, publicaremos la nueva versión en esta página con su fecha de actualización. Si el cambio es importante, también lo avisaremos dentro de la app.
+
+### Contacto
+
+Legadoss · hola@legadoss.com · Chile
+
+---
+
+# Política de privacidad de Murmullo · Legadoss
+
+URL: https://legadoss.com/privacidad-murmullo
+
+Política de privacidad
+
+## Murmullo
+
+Última actualización: 14 de diciembre de 2026
+
+### En pocas palabras
+
+- No necesitas crear una cuenta.
+- No recopilamos datos que te identifiquen.
+- No hay anuncios ni rastreo, y no vendemos ni compartimos datos.
+- Las propinas son voluntarias y se hacen fuera de la app, en Ko-fi: nunca vemos los datos de tu tarjeta.
+
+### Quiénes somos
+
+Murmullo es una app gratuita de mindfulness guiado con audios, creada por Legadoss. Esta política explica qué información usa la app y cómo la cuidamos.
+
+### Qué información usamos
+
+- Preferencias y progreso: tus ajustes y las meditaciones que has escuchado se guardan solo en tu dispositivo. No se envían a nuestros servidores.
+- Reproducción de audios: si un audio se descarga desde internet, tu dispositivo se conecta al servidor que lo aloja. Esa conexión usa datos técnicos como tu dirección IP solo para entregar el archivo; no los usamos para identificarte.
+- Notificaciones: si activas recordatorios, se programan en tu propio dispositivo y puedes desactivarlos cuando quieras.
+
+### Propinas en Ko-fi
+
+Murmullo es gratis y no tiene membresías ni contenido de pago. Si quieres apoyarnos, puedes dejar una propina voluntaria en nuestra página de Ko-fi. El botón de la app solo abre esa página: el pago ocurre fuera de Murmullo.
+
+- Qué recibimos: Ko-fi nos comparte el nombre que elijas mostrar, tu correo electrónico (para enviarte el comprobante) y el mensaje que dejes, si dejas uno. Puedes usar un apodo y marcar tu mensaje como privado.
+- El pago: lo procesan PayPal o Stripe y llega directo a nuestra cuenta. Nunca vemos los datos de tu tarjeta. Según el medio que uses, PayPal o Stripe pueden compartirnos datos propios de la transacción, como tu nombre legal.
+- Para qué los usamos: solo para agradecerte, responder si nos escribes y llevar nuestra contabilidad. No los usamos para publicidad ni los compartimos con nadie.
+Ko-fi, PayPal y Stripe tratan tus datos según sus propias políticas de privacidad. Ko-fi explica qué comparte con quienes reciben propinas en esta página de ayuda.
+
+### Lo que no hacemos
+
+- No mostramos anuncios.
+- No usamos herramientas de analítica ni de rastreo publicitario.
+- No vendemos, arrendamos ni compartimos datos con terceros.
+
+### Niñas y niños
+
+Murmullo está pensada para un público general. No recopilamos a sabiendas datos personales de menores de edad.
+
+### Eliminar tus datos
+
+Como tus preferencias viven en tu dispositivo, puedes borrarlas desde los ajustes de la app en tu teléfono o al desinstalar Murmullo.
+
+### Tus derechos
+
+Conforme a la Ley N.° 19.628 sobre protección de la vida privada y sus modificaciones, puedes pedirnos en cualquier momento acceder, rectificar, eliminar u oponerte al tratamiento de tus datos personales, si los tuviéramos. Escríbenos a hola@legadoss.com y te responderemos dentro de un plazo razonable.
+
+### Seguridad
+
+Aplicamos medidas razonables para proteger la información. Como la mayor parte de los datos queda en tu dispositivo, te recomendamos protegerlo con un bloqueo de pantalla.
+
+### Cambios a esta política
+
+Si cambiamos esta política, publicaremos la nueva versión en esta página con su fecha de actualización. Si el cambio es importante, también lo avisaremos dentro de la app.
+
+### Contacto
+
+Legadoss · hola@legadoss.com · Chile
+
+---
+
+# Cómo borrar tu cuenta de FarmeaTuCasa · Legadoss
+
+URL: https://legadoss.com/borrar-cuenta-farmeatucasa
+
+Borrar cuenta y datos
+
+## FarmeaTuCasa
+
+Última actualización: 14 de diciembre de 2026
+
+### Desde la app (al instante)
+
+- Abre FarmeaTuCasa y toca Menú.
+- Entra a Ajustes y baja hasta Tu cuenta.
+- Toca Borrar mi cuenta y mis datos y luego otra vez para confirmar.
+
+### Sin la app (por correo)
+
+Escríbenos a hola@legadoss.com con el asunto «Borrar mi cuenta de FarmeaTuCasa». Indica el nombre de tu casa en la app y, si lo vinculaste, tu correo. Para proteger a tu familia, podemos pedirte un dato más para confirmar que el hogar es tuyo. Borramos la cuenta dentro de 30 días y te avisamos por correo.
+
+### Qué se borra
+
+- Tu cuenta, tu correo vinculado y tu perfil en la casa.
+- Los recordatorios que son para ti.
+- Si eres la última persona con cuenta en la casa: la casa entera, con sus integrantes, misiones, comidas, compras, despensa, mascotas, recordatorios y decoración.
+
+### Qué se conserva
+
+Si otras personas de tu familia siguen usando la casa, se conserva lo que es de todos (misiones, comidas, compras), sin tu nombre como autor. No guardamos copias de tus datos después de borrarlos, salvo las copias de respaldo técnicas del proveedor, que se eliminan solas en su ciclo normal.
+
+Más detalles en la política de privacidad.

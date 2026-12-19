@@ -1,0 +1,23 @@
+{
+  "name": "Legadoss",
+  "short_name": "Legadoss",
+  "description": "Apps gratuitas y sin anuncios que cuidan tu atención.",
+  "lang": "es",
+  "start_url": "/",
+  "scope": "/",
+  "display": "browser",
+  "background_color": "#F6F5F1",
+  "theme_color": "#F6F5F1",
+  "icons": [
+    {
+      "src": "/marca/favicon/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/marca/favicon/apple-touch-icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
