@@ -8,7 +8,7 @@ Diseño minimalista: tipografía Outfit, mucho espacio en blanco y una hoja de q
 
 | Ruta | Qué es |
 | --- | --- |
-| `index.html` | Página principal |
+| `index.html` | Página principal (FarmeaTuCasa, Murmullo y Acertijo) |
 | `manifiesto.html` | Manifiesto Legadoss |
 | `privacidad-farmeatucasa.html` | Política de privacidad de FarmeaTuCasa |
 | `borrar-cuenta-farmeatucasa.html` | Cómo borrar la cuenta y los datos de FarmeaTuCasa (enlace para Google Play) |
@@ -19,8 +19,13 @@ Diseño minimalista: tipografía Outfit, mucho espacio en blanco y una hoja de q
 
 ## Ver el sitio
 
-Es un sitio estático sin dependencias. Abre `index.html` en el navegador, o publícalo con GitHub Pages:
-**Settings → Pages → Deploy from a branch → `main` / root**.
+Es un sitio estático sin dependencias. Abre `index.html` en el navegador.
+
+## Publicación
+
+Se publica en **https://legadoss.com** (y `www`, que redirige) con un Worker de Cloudflare llamado `legadoss-web` que sirve estos archivos como assets estáticos. El DNS de `legadoss.com` está en Cloudflare; el correo sigue en Google Workspace (MX, SPF y DKIM). Solo se publican los archivos que usan las páginas (HTML, `css/`, `js/`, el favicon y la tipografía); el kit de marca completo queda en el repo.
+
+Juegos y apps enlazados: [Acertijo](https://acertijo.legadoss.com).
 
 ## Marca
 

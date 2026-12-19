@@ -183,6 +183,14 @@ a { color: inherit; }
 .app.atencion { background: linear-gradient(155deg, #F4EADB 0%, #EBD9BE 100%); }
 .app .icono { width: 64px; height: 64px; border-radius: 20px; background: rgba(255, 255, 255, .7); display: grid; place-items: center; color: var(--verde); margin-bottom: auto; }
 .app.atencion .icono { color: #8A5A1E; }
+.app.juego { grid-column: 1 / -1; min-height: 300px; background: linear-gradient(155deg, #F3E6D3 0%, #E6CDB0 55%, #DCC3C0 100%); }
+.app.juego .icono { color: #A24A33; }
+.app.juego p { max-width: 52ch; }
+.app .jugar { position: static; margin-top: 20px; align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px; border-radius: 999px; background: var(--tinta, #1B2A23); color: #F4F6F2; text-decoration: none; font-weight: 600; transition: transform .4s var(--curva); }
+.app .jugar::after { content: ''; position: absolute; inset: 0; border-radius: inherit; }
+.app.juego { cursor: pointer; }
+.app .jugar:hover { transform: translateX(4px); }
+.app .jugar:focus-visible { outline: 3px solid #A24A33; outline-offset: 3px; }
 .app .icono svg { width: 32px; height: 32px; }
 .app .tipo { font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: var(--suave); margin: 48px 0 8px; }
 .app h3 { font-size: clamp(32px, 3.4vw, 44px); line-height: 1; letter-spacing: -0.03em; font-weight: 600; margin: 0 0 12px; }
